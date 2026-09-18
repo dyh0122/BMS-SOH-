@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 数据文件
+data/
+*.mat
+
+# 模型输出与运行产物
+outputs/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
